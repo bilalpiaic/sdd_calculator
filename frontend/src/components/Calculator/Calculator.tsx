@@ -5,7 +5,6 @@ import { ValidationService } from '../../services/ValidationService';
 import { Expression, createExpression, addTokenToExpression } from '../../models/Expression';
 import Display from './Display';
 import ButtonPanel from './ButtonPanel';
-import '../../styles/calculator.css';
 
 interface CalculatorProps {
   initialValue?: string;
